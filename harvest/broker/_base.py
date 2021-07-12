@@ -146,23 +146,6 @@ class BaseBroker:
             raise Exception(f"{func} failed")
         return wrapper
 
-    # def fetch_price(self,
-    #     start: dt.datetime, 
-    #     end: dt.datetime, 
-    #     interval: str='5MIN',
-    #     symbol: str = None):
-    #     """Returns historical price data for the specified asset and period
-    #     from storage and may call fetch_price_history to populate the storage.
-
-    #     :last: The starting date of the period, inclusive.
-    #     :today: The ending date of the period, inclusive.
-    #     :interval: The interval of requested historical data.
-    #     :symbol: The stock/crypto to get data for.
-
-    #     :returns: A pandas dataframe, same format as _handler()
-    #     """
-    #     raise NotImplementedError("This endpoint is not supported in this broker")
-
     def fetch_price_history(self,
         symbol: str,
         interval: str,
@@ -180,19 +163,6 @@ class BaseBroker:
         :returns: A pandas dataframe, same format as _handler()
         """
         raise NotImplementedError("This endpoint is not supported in this broker")
-    
-    # def fetch_latest_stock_price(self):
-    #     """Returns the latest prices for all stocks in self.watch
-
-    #     :returns: A pandas dataframe, same format as _handler()
-    #     """
-    #     raise NotImplementedError("This endpoint is not supported in this broker")
-
-    # def fetch_latest_crypto_price(self):
-    #     """Returns the latest prices for all cryptos in self.watch
-        
-    #     :returns: A pandas dataframe, same format as _handler()
-    #     """
     
     def fetch_stock_positions(self):
         """Returns all current stock positions
